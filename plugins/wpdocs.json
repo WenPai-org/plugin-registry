@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wpdocs",
+  "name": "文派文档",
+  "type": "plugin",
+  "repo": "WenPai-org/wpdocs",
+  "main_file": "wpdocs.php",
+  "description": "品牌站文档桥：保留正文 / 文档站读取 / Git 写入，绑定与旧路径跳转。",
+  "author": "WPCY.COM",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.0",
+  "requires_php": "8.0",
+  "tested_wp": "6.8",
+  "tags": [
+    "documentation",
+    "bookstack",
+    "redirects"
+  ],
+  "active": true,
+  "homepage": "https://wpcy.com/docs",
+  "author_uri": "https://wpcy.com/docs"
+}
