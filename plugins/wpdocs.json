@@ -5,7 +5,7 @@
   "type": "plugin",
   "repo": "WenPai-org/wpdocs",
   "main_file": "wpdocs.php",
-  "description": "品牌站文档桥：保留正文 / 文档站读取 / Git 写入，绑定与旧路径跳转。",
+  "description": "内容从哪来（保留正文 / 文档站读取 / Git 写入）、绑定、旧路径跳转、CocoBook 只读探测。",
   "author": "WPCY.COM",
   "license": "GPL-2.0-or-later",
   "requires_wp": "6.0",
