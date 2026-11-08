@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema.json",
+  "slug": "admincdn-tools",
+  "name": "AdminCDN Tools",
+  "type": "plugin",
+  "repo": "WenPai-org/admincdn-tools",
+  "main_file": "admincdn-tools.php",
+  "description": "AdminCDN front tools and embed package.",
+  "author": "WenPai",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.0",
+  "requires_php": "7.4",
+  "tested_wp": "6.7",
+  "tags": [
+    "tools",
+    "embed",
+    "admincdn"
+  ],
+  "active": true,
+  "homepage": "https://admincdn.com/",
+  "author_uri": "https://wenpai.org/"
+}
