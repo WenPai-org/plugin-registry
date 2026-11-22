@@ -1,0 +1,24 @@
+{
+    "$schema": "../schema.json",
+    "slug": "wei-alipay",
+    "name": "Wei Alipay Payment Gateway for WooCommerce",
+    "type": "plugin",
+    "repo": "Weixiaoduo/wei-alipay",
+    "main_file": "wei-alipay.php",
+    "description": "薇晓朵 WooCommerce 支付宝收款插件，支持电脑网站、手机网站、当面付、花呗分期与条码付，兼容 WooCommerce Blocks 与 HPOS。",
+    "homepage": "https://www.weixiaoduo.com/product/wei-alipay.html",
+    "author": "Weixiaoduo.com",
+    "author_uri": "https://www.weixiaoduo.com/",
+    "license": "GPL-3.0-only",
+    "requires_wp": "6.0",
+    "requires_php": "7.4",
+    "tested_wp": "7.1",
+    "tags": [
+        "woocommerce",
+        "alipay",
+        "payment-gateway"
+    ],
+    "support_url": "https://www.weixiaoduo.com/support",
+    "changelog_url": "https://feicode.com/Weixiaoduo/wei-alipay/releases",
+    "active": true
+}
