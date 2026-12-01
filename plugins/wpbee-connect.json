@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wpbee-connect",
+  "name": "文派小蜜蜂（WPBee Connect）",
+  "type": "plugin",
+  "repo": "WenPai-org/wpbee-connect",
+  "main_file": "wpbee-connect.php",
+  "description": "让 AI 客户端安全地帮你管理站点内容：权限受限、改完能撤销。",
+  "homepage": "https://wpcy.com/bee",
+  "author": "WPCY.COM",
+  "author_uri": "https://wpcy.com",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.5",
+  "requires_php": "7.4",
+  "tested_wp": "6.9",
+  "tags": [
+    "ai",
+    "connector",
+    "content",
+    "woocommerce",
+    "undo"
+  ],
+  "support_url": "https://wpcy.com/bee",
+  "active": true
+}
