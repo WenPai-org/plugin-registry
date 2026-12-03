@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wordyeah-captcha",
+  "name": "无言验证（WordYeah Captcha）",
+  "type": "plugin",
+  "repo": "wordyeah/wordyeah-captcha-wp",
+  "main_file": "wordyeah-captcha.php",
+  "description": "零追踪、无感工作量证明（PoW）人机验证插件，支持无言自托管节点、境内免翻墙直连与 Turnstile 双轨切换，覆盖登录、注册、评论与 WooCommerce。",
+  "homepage": "https://wuyan.org",
+  "author": "WordYeah",
+  "author_uri": "https://wordyeah.com",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.0",
+  "requires_php": "7.4",
+  "tested_wp": "6.9",
+  "tags": [
+    "captcha",
+    "security",
+    "anti-spam",
+    "pow",
+    "turnstile",
+    "woocommerce"
+  ],
+  "support_url": "https://wuyan.org",
+  "active": true
+}
