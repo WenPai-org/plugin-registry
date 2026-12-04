@@ -12,7 +12,7 @@
   "license": "Apache-2.0",
   "requires_wp": "6.0",
   "requires_php": "7.4",
-  "tested_wp": "6.8",
+  "tested_wp": "7.2",
   "tags": [
     "object-storage",
     "oss",
