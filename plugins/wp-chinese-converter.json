@@ -8,9 +8,9 @@
   "description": "WordPress 网站中文繁简转换解决方案",
   "author": "WenPai",
   "license": "GPL-2.0-or-later",
-  "requires_wp": "6.0",
-  "requires_php": "7.4",
-  "tested_wp": "6.7.1",
+  "requires_wp": "6.3",
+  "requires_php": "8.1",
+  "tested_wp": "7.2",
   "tags": [
     "slug",
     "translation"

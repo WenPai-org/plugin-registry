@@ -10,9 +10,9 @@
   "author": "WenPai",
   "author_uri": "https://wpcy.com/wpicp",
   "license": "GPL-2.0-or-later",
-  "requires_wp": "6.0",
+  "requires_wp": "6.2",
   "requires_php": "7.4",
-  "tested_wp": "6.7.1",
+  "tested_wp": "7.2",
   "tags": [
     "icp",
     "compliance"

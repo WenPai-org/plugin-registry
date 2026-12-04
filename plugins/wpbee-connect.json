@@ -12,7 +12,7 @@
   "license": "GPL-2.0-or-later",
   "requires_wp": "6.5",
   "requires_php": "7.4",
-  "tested_wp": "6.9",
+  "tested_wp": "7.2",
   "tags": [
     "ai",
     "connector",
