@@ -3,7 +3,7 @@
   "slug": "wpbee",
   "name": "文派小蜜蜂（WPBee）",
   "type": "plugin",
-  "repo": "WenPai-org/wpbee-connect",
+  "repo": "WenPai-org/wpbee",
   "main_file": "wpbee.php",
   "description": "让 AI 客户端安全管理 WordPress 站点、多站点站群与店群：权限受限、高危二次确认、30 天可撤回。",
   "homepage": "https://wpbee.com",
