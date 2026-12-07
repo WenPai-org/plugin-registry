@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wpbee",
+  "name": "文派小蜜蜂（WPBee）",
+  "type": "plugin",
+  "repo": "WenPai-org/wpbee-connect",
+  "main_file": "wpbee.php",
+  "description": "让 AI 客户端安全管理 WordPress 站点、多站点站群与店群：权限受限、高危二次确认、30 天可撤回。",
+  "homepage": "https://wpbee.com",
+  "author": "WPCY.COM",
+  "author_uri": "https://wpcy.com",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.5",
+  "requires_php": "7.4",
+  "tested_wp": "7.2",
+  "tags": [
+    "ai",
+    "mcp",
+    "multisite",
+    "woocommerce",
+    "undo"
+  ],
+  "support_url": "https://wpbee.com",
+  "active": true
+}
