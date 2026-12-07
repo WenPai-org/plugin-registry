@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wpmultisite-commerce",
+  "name": "WPMultisite Commerce（文派多站点店群中枢）",
+  "type": "plugin",
+  "repo": "WPMultisite/wpmultisite-commerce",
+  "main_file": "wpmultisite-commerce.php",
+  "description": "WooCommerce 多商店店群中枢：HPOS 异步跨店 GMV 汇总、总店加价队列分发、库存联动校验、脱敏分账策略模板与 9 项 AI 能力。",
+  "homepage": "https://wpmultisite.com/plugins/wpmultisite-commerce/",
+  "author": "WPMultisite.com",
+  "author_uri": "https://wpmultisite.com/",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.7",
+  "requires_php": "8.1",
+  "tested_wp": "7.2",
+  "tags": [
+    "multisite",
+    "woocommerce",
+    "commerce",
+    "ai",
+    "mcp"
+  ],
+  "support_url": "https://wpmultisite.com/",
+  "active": true
+}
