@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wpmultisite-sync",
+  "name": "WPMultisite Sync（文派多站点队列同步）",
+  "type": "plugin",
+  "repo": "WPMultisite/wpmultisite-sync",
+  "main_file": "wpmultisite-sync.php",
+  "description": "8 合 1 队列化 WordPress 多站点同步引擎：FSE 模板、样式、样板、白名单设置、媒体与用户角色分片同步与逐站快照回滚。",
+  "homepage": "https://wpmultisite.com/plugins/wpmultisite-sync/",
+  "author": "WPMultisite.com",
+  "author_uri": "https://wpmultisite.com/",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.7",
+  "requires_php": "8.1",
+  "tested_wp": "7.2",
+  "tags": [
+    "multisite",
+    "sync",
+    "fse",
+    "ai",
+    "mcp"
+  ],
+  "support_url": "https://wpmultisite.com/",
+  "active": true
+}

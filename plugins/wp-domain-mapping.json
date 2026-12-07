@@ -1,19 +1,21 @@
 {
   "$schema": "../schema.json",
   "slug": "wp-domain-mapping",
-  "name": "文派域名映射",
+  "name": "WP Domain Mapping（文派域名映射）",
   "type": "plugin",
   "repo": "WenPai-org/wp-domain-mapping",
   "main_file": "wp-domain-mapping.php",
-  "description": "WordPress 多站点子站绑定域名",
-  "author": "WenPai",
+  "description": "WordPress 多站点自定义域名映射、Public/Admin 双主机备案隔离、DNS/HTTPS 预检、批量 URL 改写与 AI 能力。",
+  "author": "WPMultisite.com",
   "license": "GPL-2.0-or-later",
-  "requires_wp": "6.0",
+  "requires_wp": "6.7",
   "requires_php": "7.4",
-  "tested_wp": "6.7.1",
+  "tested_wp": "7.2",
   "tags": [
     "multisite",
-    "domain"
+    "domain",
+    "ai",
+    "mcp"
   ],
   "icons": {
     "1x": "https://updates.wenpai.net/assets/wp-domain-mapping/icon-128x128.png",
@@ -25,6 +27,7 @@
     "high": "https://updates.wenpai.net/assets/wp-domain-mapping/banner-1544x500.png"
   },
   "active": true,
-  "homepage": "https://wpcy.com/wp-domain-mapping",
-  "author_uri": "https://wpcy.com/wp-domain-mapping"
+  "homepage": "https://wpmultisite.com/plugins/wp-domain-mapping/",
+  "author_uri": "https://wpmultisite.com/",
+  "support_url": "https://wpmultisite.com/"
 }

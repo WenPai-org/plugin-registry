@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wpmultisite-core",
+  "name": "WPMultisite Core（文派多站点中枢）",
+  "type": "plugin",
+  "repo": "WPMultisite/wpmultisite-core",
+  "main_file": "wpmultisite-core.php",
+  "description": "4 合 1 AI 原生 WordPress 多站点治理中枢：站点台账、全网健康巡检、插件准入、规范漂移扫描、白名单设置与网络白标。",
+  "homepage": "https://wpmultisite.com/",
+  "author": "WPMultisite.com",
+  "author_uri": "https://wpmultisite.com/",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.7",
+  "requires_php": "8.1",
+  "tested_wp": "7.2",
+  "tags": [
+    "multisite",
+    "ai",
+    "mcp",
+    "governance"
+  ],
+  "support_url": "https://wpmultisite.com/",
+  "active": true
+}
