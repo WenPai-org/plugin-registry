@@ -5,7 +5,7 @@
   "type": "plugin",
   "repo": "WenPai-org/wpdate",
   "main_file": "wpdate.php",
-  "description": "为 WordPress 提供精准中国农历、二十四节气、相对时间美化、前台日历小工具与国务院法定节假日及调休补班计算服务。",
+  "description": "文派日历（WPDate）为 WordPress 提供精准中国农历、二十四节气、相对时间美化、前台日历小工具与国务院法定节假日及调休补班计算服务。",
   "homepage": "https://wpcy.com/date",
   "author": "WPCY.COM",
   "author_uri": "https://wpcy.com",
