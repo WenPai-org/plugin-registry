@@ -5,17 +5,20 @@
   "type": "plugin",
   "repo": "WenPai-org/wpdate",
   "main_file": "wpdate.php",
-  "description": "WordPress 显示中国农历日期",
-  "homepage": "https://wpcy.com/wpdate",
-  "author": "WenPai",
-  "author_uri": "https://wpcy.com/wpdate",
+  "description": "文派日历（WPDate）为 WordPress 提供精准中国农历、二十四节气、相对时间美化、前台日历小工具与国务院法定节假日及调休补班计算服务。",
+  "homepage": "https://wpcy.com/date",
+  "author": "WPCY.COM",
+  "author_uri": "https://wpcy.com",
   "license": "GPL-2.0-or-later",
-  "requires_wp": "6.0",
+  "requires_wp": "6.2",
   "requires_php": "7.4",
-  "tested_wp": "6.7.1",
+  "tested_wp": "6.9",
   "tags": [
     "calendar",
-    "lunar"
+    "lunar",
+    "holidays",
+    "solar-terms",
+    "workdays"
   ],
   "icons": {
     "1x": "https://updates.wenpai.net/assets/wpdate/icon-128x128.png",

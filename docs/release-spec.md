@@ -88,8 +88,8 @@ composer.json  composer.lock（除非运行时需要 autoload）
 
 ### Release Assets
 每个 Release 必须包含：
-1. `{slug}-{version}.zip` — 插件 ZIP 包
-2. `{slug}-{version}.zip.sha256` — SHA-256 校验文件
+1. `{slug}-{version}.zip`：插件 ZIP 包
+2. `{slug}-{version}.zip.sha256`：SHA-256 校验文件
 
 ### Release Body 模板
 ```markdown
