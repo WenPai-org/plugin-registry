@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wei-wechatpay",
+  "name": "薇晓朵微信支付",
+  "type": "plugin",
+  "repo": "Weixiaoduo/wei-wechatpay",
+  "main_file": "wei-wechatpay.php",
+  "description": "薇晓朵 WooCommerce 微信支付收款网关，支持扫码支付、JSAPI 与 H5 支付，配对 wei-wechat 使用。",
+  "homepage": "https://weixiaoduo.com/product/wei-wechatpay.html",
+  "author": "Weixiaoduo.com",
+  "author_uri": "https://weixiaoduo.com/",
+  "license": "GPL-3.0-or-later",
+  "requires_wp": "6.6",
+  "requires_php": "7.4",
+  "tested_wp": "7.1",
+  "tags": [
+    "woocommerce",
+    "wechat-pay",
+    "payment-gateway"
+  ],
+  "support_url": "https://weixiaoduo.com/support",
+  "changelog_url": "https://feicode.com/Weixiaoduo/wei-wechatpay/releases",
+  "active": true
+}
