@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wei-invoice",
+  "name": "薇晓朵自助开票与财务",
+  "type": "plugin",
+  "repo": "Weixiaoduo/wei-invoice",
+  "main_file": "wei-invoice.php",
+  "description": "薇晓朵企业采购财务与自助开票插件，统一管理发票抬头、对公转账凭单与开票进度。",
+  "homepage": "https://weixiaoduo.com/",
+  "author": "Weixiaoduo.com",
+  "author_uri": "https://weixiaoduo.com/",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.6",
+  "requires_php": "8.1",
+  "tested_wp": "7.1",
+  "tags": [
+    "woocommerce",
+    "invoice",
+    "finance"
+  ],
+  "support_url": "https://weixiaoduo.com/support",
+  "changelog_url": "https://feicode.com/Weixiaoduo/wei-invoice/releases",
+  "active": true
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wei-wechat",
+  "name": "薇晓朵微信核心集成",
+  "type": "plugin",
+  "repo": "Weixiaoduo/wei-wechat",
+  "main_file": "wei-wechat.php",
+  "description": "薇晓朵 WordPress 微信核心集成插件，提供微信 OAuth 登录、JSSDK 与商户凭据统一管理。",
+  "homepage": "https://weixiaoduo.com/product/wei-wechat.html",
+  "author": "Weixiaoduo.com",
+  "author_uri": "https://weixiaoduo.com/",
+  "license": "GPL-3.0-or-later",
+  "requires_wp": "6.6",
+  "requires_php": "7.4",
+  "tested_wp": "7.1",
+  "tags": [
+    "wechat",
+    "oauth",
+    "jssdk"
+  ],
+  "support_url": "https://weixiaoduo.com/support",
+  "changelog_url": "https://feicode.com/Weixiaoduo/wei-wechat/releases",
+  "active": true
+}
