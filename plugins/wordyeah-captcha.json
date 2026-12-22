@@ -15,7 +15,6 @@
   "tested_wp": "6.9",
   "tags": [
     "captcha",
-    "security",
     "anti-spam",
     "pow",
     "turnstile",

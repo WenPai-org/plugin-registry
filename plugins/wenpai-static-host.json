@@ -18,6 +18,5 @@
     "cdn",
     "rewrite"
   ],
-  "active": true,
-  "version": "1.0.1"
+  "active": true
 }

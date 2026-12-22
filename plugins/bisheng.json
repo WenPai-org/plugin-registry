@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema.json",
+  "slug": "bisheng",
+  "name": "笔笙编辑器",
+  "type": "plugin",
+  "repo": "bisheng/bisheng",
+  "main_file": "bisheng.php",
+  "description": "笔笙编辑器（Bisheng）：AI 原生可视化 HTML 页面编辑器，支持前台实景编辑、整页模板库、站点品牌样式同步与外部智能体协同。",
+  "homepage": "https://bisheng.wenpai.cn",
+  "author": "文派开源",
+  "author_uri": "https://wpcy.com",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.4",
+  "requires_php": "7.4",
+  "tested_wp": "7.2",
+  "tags": [
+    "visual-editor",
+    "html-editor",
+    "gutenberg",
+    "fse",
+    "ai"
+  ],
+  "active": true
+}

@@ -10,7 +10,7 @@
   "license": "GPL-2.0-or-later",
   "requires_wp": "6.0",
   "requires_php": "8.0",
-  "tested_wp": "6.8",
+  "tested_wp": "7.2",
   "tags": [
     "documentation",
     "bookstack",

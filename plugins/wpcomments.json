@@ -1,11 +1,11 @@
 {
   "$schema": "../schema.json",
   "slug": "wpcomments",
-  "name": "WenPai Comments",
+  "name": "文派评论",
   "type": "plugin",
   "repo": "WenPai-org/wpcomments",
   "main_file": "wpcomments.php",
-  "description": "Modular comment controls and moderation tools for WordPress.",
+  "description": "文派评论（WPComments）：模块化 WordPress 评论治理与审核增强插件，提供常用回复、防垃圾规则与批量清理工具。",
   "author": "WenPai",
   "license": "GPL-2.0-or-later",
   "requires_wp": "5.9",
