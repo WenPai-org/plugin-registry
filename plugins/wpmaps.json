@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wpmaps",
+  "name": "文派地图",
+  "type": "plugin",
+  "repo": "WenPai-org/wpmaps",
+  "main_file": "wpmaps.php",
+  "description": "文派地图（WPMaps）：免侵权 3D 街区地图名片与多门店导览插件，内置中国 1,000 地标微缩图标库、12 套制图画风、CSV 门店导入与多坐标系纠偏。",
+  "homepage": "https://maps.motucloud.com/",
+  "author": "文派开源",
+  "author_uri": "https://wpcy.com",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.2",
+  "requires_php": "7.4",
+  "tested_wp": "7.2",
+  "tags": [
+    "map",
+    "china",
+    "gutenberg",
+    "elementor",
+    "localbusiness"
+  ],
+  "active": true
+}

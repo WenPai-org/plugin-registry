@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "slug": "wpsss",
-  "name": "文派智储 WPSSS",
+  "name": "文派智储",
   "type": "plugin",
   "repo": "WenPai-org/wpsss",
   "main_file": "wpsss.php",

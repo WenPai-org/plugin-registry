@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "slug": "wpbee",
-  "name": "文派小蜜蜂（WPBee）",
+  "name": "文派小蜜蜂",
   "type": "plugin",
   "repo": "WenPai-org/wpbee",
   "main_file": "wpbee.php",

@@ -1,7 +1,7 @@
 {
   "$schema": "../schema.json",
   "slug": "wpbridge",
-  "name": "WPBridge",
+  "name": "文派云桥",
   "type": "plugin",
   "repo": "WenPai-org/wpbridge",
   "main_file": "wpbridge.php",
