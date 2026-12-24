@@ -6,7 +6,7 @@
   "repo": "WenPai-org/wpslug",
   "main_file": "wpslug.php",
   "description": "WordPress 文章别名 slug 拼音和翻译自动生成",
-  "author": "WPSlug.com",
+  "author": "文派开源",
   "license": "GPL-2.0-or-later",
   "requires_wp": "6.0",
   "requires_php": "7.4",
@@ -27,5 +27,7 @@
   },
   "active": true,
   "homepage": "https://wpcy.com/slug",
-  "author_uri": "https://wpcy.com/slug"
+  "author_uri": "https://wpcy.com",
+  "ecosystem": "core",
+  "channel": "public"
 }

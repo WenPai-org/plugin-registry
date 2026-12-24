@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema.json",
+  "slug": "feimail-smtp",
+  "name": "菲邮 SMTP",
+  "type": "plugin",
+  "repo": "WenPai-org/feimail-smtp",
+  "main_file": "feimail-smtp.php",
+  "description": "轻量级 WordPress SMTP 事务发信与日志插件，支持多站点统一配置与加密凭据存储。",
+  "homepage": "https://feimail.com/",
+  "author": "feiMail.com",
+  "author_uri": "https://feimail.com/",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.2",
+  "requires_php": "7.4",
+  "tested_wp": "7.2",
+  "tags": [
+    "smtp",
+    "email",
+    "mail",
+    "feimail"
+  ],
+  "active": true,
+  "namespace": "wenpai",
+  "ecosystem": "core",
+  "channel": "public"
+}

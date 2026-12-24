@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema.json",
+  "slug": "wenpai-ambient",
+  "name": "文派小朵氛围",
+  "type": "plugin",
+  "repo": "WenPai-org/wenpai-ambient",
+  "main_file": "wenpai-ambient.php",
+  "description": "中文站点二十四节气氛围、传统节日视觉装饰与轻量纯 CSS 主题装扮工具。",
+  "homepage": "https://wpcy.com/ambient",
+  "author": "文派开源",
+  "author_uri": "https://wpcy.com",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.2",
+  "requires_php": "7.4",
+  "tested_wp": "7.2",
+  "tags": [
+    "ambient",
+    "festival",
+    "solar-terms",
+    "theme"
+  ],
+  "active": true,
+  "namespace": "wenpai",
+  "ecosystem": "core",
+  "channel": "internal"
+}

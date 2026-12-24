@@ -20,5 +20,8 @@
   ],
   "support_url": "https://weixiaoduo.com/support",
   "changelog_url": "https://feicode.com/Weixiaoduo/wei-invoice/releases",
-  "active": true
+  "active": true,
+  "requires_license": true,
+  "channel": "commercial",
+  "ecosystem": "commercial"
 }

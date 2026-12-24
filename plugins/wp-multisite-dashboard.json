@@ -1,21 +1,23 @@
 {
   "$schema": "../schema.json",
   "slug": "wp-multisite-dashboard",
-  "name": "WP Multisite Dashboard",
+  "name": "文派多站点仪表盘",
   "type": "plugin",
   "repo": "WPMultisite/wp-multisite-dashboard",
   "main_file": "wp-multisite-dashboard.php",
   "description": "Essential dashboard widgets for WordPress multisite administrators",
   "homepage": "https://wpcy.com/wp-multisite-dashboard",
-  "author": "WPMultisite.com",
-  "author_uri": "https://wpcy.com/wp-multisite-dashboard",
+  "author": "文派开源",
+  "author_uri": "https://wpcy.com",
   "license": "GPLv2+",
   "requires_wp": "6.0",
   "requires_php": "7.4",
-  "tested_wp": "6.8",
+  "tested_wp": "7.2",
   "tags": [
     "multisite",
     "dashboard"
   ],
-  "active": true
+  "active": true,
+  "ecosystem": "multisite",
+  "channel": "public"
 }

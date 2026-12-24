@@ -20,5 +20,7 @@
     "fse",
     "ai"
   ],
-  "active": true
+  "active": true,
+  "ecosystem": "core",
+  "channel": "public"
 }

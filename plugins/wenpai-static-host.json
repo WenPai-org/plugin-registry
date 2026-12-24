@@ -18,5 +18,6 @@
     "cdn",
     "rewrite"
   ],
-  "active": true
+  "active": true,
+  "channel": "internal"
 }

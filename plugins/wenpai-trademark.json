@@ -26,5 +26,6 @@
   },
   "active": true,
   "homepage": "https://wpcy.com/wenpai-trademark",
-  "author_uri": "https://wpcy.com/wenpai-trademark"
+  "author_uri": "https://wpcy.com/wenpai-trademark",
+  "channel": "internal"
 }

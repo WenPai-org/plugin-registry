@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema.json",
+  "slug": "cyberforums-connect",
+  "name": "赛博论坛连接器",
+  "type": "plugin",
+  "repo": "WenPai-org/cyberforums-connect",
+  "main_file": "cyberforums-connect.php",
+  "description": "连接 WordPress 与赛博论坛（Discourse），提供单点登录、文章同步与评论双向联动。",
+  "homepage": "https://cyberforums.com/",
+  "author": "文派开源",
+  "author_uri": "https://wpcy.com",
+  "license": "GPL-2.0-or-later",
+  "requires_wp": "6.2",
+  "requires_php": "7.4",
+  "tested_wp": "7.2",
+  "tags": [
+    "discourse",
+    "forum",
+    "sso",
+    "community"
+  ],
+  "active": true,
+  "namespace": "wenpai",
+  "ecosystem": "core",
+  "channel": "public"
+}

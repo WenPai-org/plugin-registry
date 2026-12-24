@@ -28,7 +28,10 @@
     },
     "type": {
       "type": "string",
-      "enum": ["plugin", "theme"],
+      "enum": [
+        "plugin",
+        "theme"
+      ],
       "description": "包类型（当前仅支持 plugin，theme 计划中）"
     },
     "repo": {
@@ -93,17 +96,37 @@
     "icons": {
       "type": "object",
       "properties": {
-        "1x": { "type": "string", "format": "uri", "description": "128x128 图标 URL" },
-        "2x": { "type": "string", "format": "uri", "description": "256x256 高清图标 URL" },
-        "svg": { "type": "string", "format": "uri", "description": "SVG 矢量图标 URL" }
+        "1x": {
+          "type": "string",
+          "format": "uri",
+          "description": "128x128 图标 URL"
+        },
+        "2x": {
+          "type": "string",
+          "format": "uri",
+          "description": "256x256 高清图标 URL"
+        },
+        "svg": {
+          "type": "string",
+          "format": "uri",
+          "description": "SVG 矢量图标 URL"
+        }
       },
       "description": "插件图标 URL（如未指定，云桥将从仓库 .wordpress-org/ 目录自动读取）"
     },
     "banners": {
       "type": "object",
       "properties": {
-        "low": { "type": "string", "format": "uri", "description": "772x250 横幅 URL" },
-        "high": { "type": "string", "format": "uri", "description": "1544x500 高清横幅 URL" }
+        "low": {
+          "type": "string",
+          "format": "uri",
+          "description": "772x250 横幅 URL"
+        },
+        "high": {
+          "type": "string",
+          "format": "uri",
+          "description": "1544x500 高清横幅 URL"
+        }
       },
       "description": "插件横幅 URL（如未指定，云桥将从仓库 .wordpress-org/ 目录自动读取）"
     },
@@ -112,10 +135,20 @@
       "items": {
         "type": "object",
         "properties": {
-          "src": { "type": "string", "format": "uri", "description": "截图 URL" },
-          "caption": { "type": "string", "maxLength": 200, "description": "截图说明" }
+          "src": {
+            "type": "string",
+            "format": "uri",
+            "description": "截图 URL"
+          },
+          "caption": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "截图说明"
+          }
         },
-        "required": ["src"]
+        "required": [
+          "src"
+        ]
       },
       "maxItems": 10,
       "description": "插件截图列表"
@@ -134,6 +167,28 @@
       "type": "boolean",
       "default": true,
       "description": "是否在更新通道中激活"
+    },
+    "requires_license": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否为商业授权插件（true 时不纳入公开免费安装目录 /api/v1/catalog）"
+    },
+    "namespace": {
+      "type": "string",
+      "description": "产品归属命名空间（wenpai / weixiaoduo / wpmultisite 等）"
+    },
+    "ecosystem": {
+      "type": "string",
+      "description": "生态分组标识（core / multisite / commercial / tools）"
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "public",
+        "commercial",
+        "internal"
+      ],
+      "description": "分发通道（public / commercial / internal；commercial 与 internal 均不纳入公开免费安装目录 /api/v1/catalog）"
     }
   },
   "additionalProperties": false
