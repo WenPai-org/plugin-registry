@@ -20,6 +20,10 @@
     "webp",
     "svg"
   ],
+  "banners": {
+    "low": "https://updates.wenpai.net/assets/wpphoto/banner-772x250.png",
+    "high": "https://updates.wenpai.net/assets/wpphoto/banner-1544x500.png"
+  },
   "active": true,
   "ecosystem": "core",
   "channel": "public"

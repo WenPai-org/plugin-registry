@@ -19,6 +19,10 @@
     "mail",
     "feimail"
   ],
+  "banners": {
+    "low": "https://updates.wenpai.net/assets/feimail-smtp/banner-772x250.png",
+    "high": "https://updates.wenpai.net/assets/feimail-smtp/banner-1544x500.png"
+  },
   "active": true,
   "namespace": "wenpai",
   "ecosystem": "core",

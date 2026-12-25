@@ -20,6 +20,10 @@
     "fse",
     "ai"
   ],
+  "banners": {
+    "low": "https://updates.wenpai.net/assets/bisheng/banner-772x250.png",
+    "high": "https://updates.wenpai.net/assets/bisheng/banner-1544x500.png"
+  },
   "active": true,
   "ecosystem": "core",
   "channel": "public"
