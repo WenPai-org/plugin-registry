@@ -5,7 +5,7 @@
   "type": "plugin",
   "repo": "WenPai-org/wpslug",
   "main_file": "wpslug.php",
-  "description": "WordPress 文章别名 slug 拼音和翻译自动生成",
+  "description": "WordPress 中文拼音、跨语言转写与智能翻译别名（Slug）生成插件",
   "author": "文派开源",
   "license": "GPL-2.0-or-later",
   "requires_wp": "6.0",
@@ -13,8 +13,9 @@
   "tested_wp": "7.2",
   "tags": [
     "slug",
-    "seo",
-    "pinyin"
+    "pinyin",
+    "translation",
+    "seo"
   ],
   "icons": {
     "1x": "https://updates.wenpai.net/assets/wpslug/icon-128x128.png",

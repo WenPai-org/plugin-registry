@@ -5,7 +5,7 @@
   "type": "plugin",
   "repo": "WenPai-org/wp-china-yes",
   "main_file": "wp-china-yes.php",
-  "description": "中国 WordPress 生态基础设施软件",
+  "description": "开源 WordPress 与 WooCommerce 中国站点加速与生态底座",
   "homepage": "https://wpcy.com",
   "author": "文派开源",
   "author_uri": "https://wpcy.com",
@@ -14,8 +14,11 @@
   "requires_php": "8.0",
   "tested_wp": "7.2",
   "tags": [
-    "slug",
-    "ecosystem"
+    "china",
+    "wordpress",
+    "woocommerce",
+    "ecosystem",
+    "wpcy"
   ],
   "icons": {
     "1x": "https://updates.wenpai.net/assets/wp-china-yes/icon-128x128.png",

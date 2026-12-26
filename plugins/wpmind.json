@@ -5,7 +5,7 @@
   "type": "plugin",
   "repo": "WenPai-org/wpmind",
   "main_file": "wpmind.php",
-  "description": "基于 AI 的页面构建器",
+  "description": "WordPress 原生多模型 AI 网关、预算缓存与 GEO 搜索优化中枢",
   "homepage": "https://wpcy.com/mind",
   "author": "文派开源",
   "author_uri": "https://wpcy.com",
@@ -15,7 +15,9 @@
   "tested_wp": "7.2",
   "tags": [
     "ai",
-    "content"
+    "llm",
+    "geo",
+    "gateway"
   ],
   "icons": {
     "1x": "https://updates.wenpai.net/assets/wpmind/icon-128x128.png",
