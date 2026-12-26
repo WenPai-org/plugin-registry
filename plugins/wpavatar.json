@@ -5,8 +5,8 @@
   "type": "plugin",
   "repo": "WenPai-org/wpavatar",
   "main_file": "wpavatar.php",
-  "description": "面向中国互联网用户的开放式网络头像服务",
-  "homepage": "https://wpcy.com/wpavatar",
+  "description": "对接初认头像（Cravatar）的 WordPress 高速头像分发与本地缓存插件",
+  "homepage": "https://wpcy.com/avatar",
   "author": "文派开源",
   "author_uri": "https://wpcy.com",
   "license": "GPL-2.0-or-later",
@@ -15,7 +15,8 @@
   "tested_wp": "7.2",
   "tags": [
     "avatar",
-    "cravatar"
+    "cravatar",
+    "gravatar"
   ],
   "icons": {
     "1x": "https://updates.wenpai.net/assets/wpavatar/icon-128x128.png",
